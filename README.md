@@ -1,16 +1,44 @@
-# stockmarkettask
+# Stock Market Task
 
-A new Flutter project.git log -1
+This is a Flutter application for managing a simple stock portfolio.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+* Login Screen
+* Dashboard Screen
+* Add Stock Screen
+* Portfolio Price Calculation
+* Grand Total Calculation
+* Dark Theme and Light Theme
+* Reusable Common Widgets
+* Utility Functions
 
-A few resources to get you started if this is your first Flutter project:
+## API
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Stock market data is fetched using the Alpha Vantage API.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference. 
+## How to Run
+
+Clone the repository:
+
+git clone https://github.com/ManiMsm03/stock-market-task.git
+
+Install dependencies:
+
+flutter pub get
+
+Run the app:
+
+flutter run
+
+## Current Progress
+
+* Login screen completed
+* Dashboard screen completed
+* Add stock screen completed
+* Portfolio price and grand total calculation completed
+
+## Developer
+
+Manikandan
+GitHub: https://github.com/ManiMsm03

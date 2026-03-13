@@ -35,11 +35,6 @@ class StockProvider extends ChangeNotifier{
 
     final response = await commonService.getApiCall(name);
 
-    if(response==null||response['Global Quote']==null ){
-      commonSnackBar(TextHelper.invalidShareName,ColorHelper.red);
-      return;
-    }
-
     try{
       if(response['Global Quote'] != ""&&response['Global Quote']!=null){
         StockListGetModel stock = StockListGetModel.fromJson(response);
