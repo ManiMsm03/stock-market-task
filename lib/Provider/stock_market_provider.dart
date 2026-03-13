@@ -10,8 +10,10 @@ import '../widgets/common_elevated_button.dart';
 class StockProvider extends ChangeNotifier{
    bool isDarkTheme = true;
    double totalValue = 0.0;
-  final String totalCo2 = "";
-  final String greenScore = "";
+  final String totalCo2 = "0.0";
+  final String greenScore = "0.0";
+  final String esgScore = "0.0";
+  final String co2Score = "0.0";
   final CommonService commonService =CommonService();
    bool isLoading = false;
   List stackList = [];

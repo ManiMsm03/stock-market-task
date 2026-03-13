@@ -23,6 +23,9 @@ class TextHelper{
   static const String stockValidation  = "Enter shares name";
   static const String amountValidation  = "Enter the amount";
   static const String invalidShareName  = "Invalid Shares Name";
+  static const String totalPortfolio  = "Total Portfolio";
+  static const String totalCo2  = "Total CO2";
+  static const String greenScore  = "Green Score";
 
 
 }

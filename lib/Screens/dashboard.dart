@@ -63,9 +63,9 @@ class _DashboardState extends State<Dashboard> {
             ),
             body: Column(
               children: [
-                Text("Total Portfolio: \$${stackProvider.totalValue}",style: TextStyle( color: stackProvider.isDarkTheme?ColorHelper.white:ColorHelper.black,),),
-                Text("Total CO2 : ${stackProvider.totalCo2}",style: TextStyle( color: stackProvider.isDarkTheme?ColorHelper.white:ColorHelper.black,)),
-                Text("Green Score: ${stackProvider.greenScore}",style: TextStyle( color: stackProvider.isDarkTheme?ColorHelper.white:ColorHelper.black,)),
+                Text("${TextHelper.totalPortfolio}: \$${stackProvider.totalValue}",style: TextStyle( color: stackProvider.isDarkTheme?ColorHelper.white:ColorHelper.black,),),
+                Text("${TextHelper.totalCo2} : ${stackProvider.totalCo2}",style: TextStyle( color: stackProvider.isDarkTheme?ColorHelper.white:ColorHelper.black,)),
+                Text("${TextHelper.greenScore}: ${stackProvider.greenScore}",style: TextStyle( color: stackProvider.isDarkTheme?ColorHelper.white:ColorHelper.black,)),
                 Divider(),
 
                 Expanded(
@@ -79,7 +79,7 @@ class _DashboardState extends State<Dashboard> {
                         title: Text(stock.the01Symbol,style: TextStyle( color: stackProvider.isDarkTheme?ColorHelper.white:ColorHelper.black,)),
 
                         subtitle: Text(
-                          "${TextHelper.shares}: ${stock.shareAmount} | ${TextHelper.esg}: ${stock.the06Volume} | ${TextHelper.co}${TextHelper.numericTwo}: ${stock.the02Open}",style: TextStyle( color: stackProvider.isDarkTheme?ColorHelper.white:ColorHelper.black,)
+                          "${TextHelper.shares}: ${stock.shareAmount} | ${TextHelper.esg}: ${stackProvider.esgScore} | ${TextHelper.co}${TextHelper.numericTwo}: ${stackProvider.co2Score}",style: TextStyle( color: stackProvider.isDarkTheme?ColorHelper.white:ColorHelper.black,)
                         ),
 
                         trailing: Text(price,style: TextStyle( color: stackProvider.isDarkTheme?ColorHelper.white:ColorHelper.black,)),
