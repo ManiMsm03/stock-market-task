@@ -1,5 +1,6 @@
 import 'dart:convert';
 // ignore: depend_on_referenced_packages
+import 'package:flutter/foundation.dart';
 import 'package:http/http.dart';
 import 'package:stockmarkettask/Utils/color_helper.dart';
 
@@ -17,6 +18,10 @@ class CommonService{
     try {
       String alphaVantageGetApi = "https://www.alphavantage.co/query?function=GLOBAL_QUOTE&symbol=$name&apikey=$apiKey";
       final response = await get(Uri.parse(alphaVantageGetApi));
+
+      if (kDebugMode) {
+        print(response.body);
+      }
 
       if (response.statusCode == 200) {
         return jsonDecode(response.body);
